@@ -1,5 +1,5 @@
 context:
-  version: "69.8.0"
+  version: "69.10.0"
 
 package:
   name: vercel-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/vercel/-/vercel-${{ version }}.tgz
-  sha256: a9faa73de0a9859ca0d96a7d2b0c5d862e4962cfb7d18156095cf59397bfce32
+  sha256: c8a69356f0c207ed5d73ca4c8294861f9c2d8681a0066a5a048330a487f798c5
 
 build:
   noarch: generic
